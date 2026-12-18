@@ -4,6 +4,7 @@
   "package": "bettermounthud.mixin",
   "compatibilityLevel": "JAVA_17",
   "client": [
+    "AppleSkinMixin",
     "VanillaGuiOverlayMixin"
   ],
   "injectors": {

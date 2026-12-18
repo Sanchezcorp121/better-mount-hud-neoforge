@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1
+- AppleSkin's saturation and exhaustion overlays now show on the food bar while riding.
+
 ## 1.0.0 for 1.20.4
 - 1.20.4 build. Same features as the other versions.
 
